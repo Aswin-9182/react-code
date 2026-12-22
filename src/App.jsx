@@ -13,7 +13,9 @@ export default function App() {
       <DoctorCard name='Aswin' age='25' gender='male' specialization='general'/> */}
       {/* <Patients/> */}
       {/* <AddDocter/> */}
+      
       <Patient />
+      {/* <DoctorsLogic/> */}
       {/* <Doctors/> */}
     </div>
   )
